@@ -1,0 +1,77 @@
+{
+  "split": "test",
+  "videos": 18,
+  "rep_counting": {
+    "exact_match_videos": 1.0,
+    "mean_abs_error": 0.0,
+    "total_gt": 144,
+    "total_pred": 144,
+    "count_accuracy": 1.0
+  },
+  "error_detection": {
+    "per_class": {
+      "elbow_drift": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 26,
+        "confusion_matrix": {
+          "tn": 118,
+          "fp": 0,
+          "fn": 0,
+          "tp": 26
+        }
+      },
+      "body_swing": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 33,
+        "confusion_matrix": {
+          "tn": 111,
+          "fp": 0,
+          "fn": 0,
+          "tp": 33
+        }
+      },
+      "incomplete_rom": {
+        "precision": 0.8611111111111112,
+        "recall": 0.96875,
+        "f1": 0.9117647058823529,
+        "support": 32,
+        "confusion_matrix": {
+          "tn": 107,
+          "fp": 5,
+          "fn": 1,
+          "tp": 31
+        }
+      },
+      "excessive_speed": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 21,
+        "confusion_matrix": {
+          "tn": 123,
+          "fp": 0,
+          "fn": 0,
+          "tp": 21
+        }
+      }
+    },
+    "macro_f1": 0.9779411764705882,
+    "macro_precision": 0.9652777777777778,
+    "macro_recall": 0.9921875,
+    "exact_match": 0.9583333333333334,
+    "n": 144,
+    "false_feedback_rate": 0.05263157894736842
+  },
+  "score_stability": {
+    "correct_rep_mean_score": 98.04531328836808,
+    "mean_within_subject_std": 2.159786331855459
+  },
+  "latency_ms_feature_inference_only": {
+    "mean": 0.2765056014692449,
+    "p95": 0.07096119999232534
+  }
+}

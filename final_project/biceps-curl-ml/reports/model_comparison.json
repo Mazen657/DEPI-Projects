@@ -1,0 +1,398 @@
+{
+  "chosen": "random_forest",
+  "reason": "RF within 0.01 macro-F1 of XGBoost -> simplest model preferred",
+  "models": {
+    "random_forest": {
+      "params": {
+        "n_estimators": 300,
+        "class_weight": "balanced_subsample"
+      },
+      "thresholds": {
+        "elbow_drift": 0.49999999999999994,
+        "body_swing": 0.49999999999999994,
+        "incomplete_rom": 0.49999999999999994,
+        "excessive_speed": 0.49999999999999994
+      },
+      "validation": {
+        "per_class": {
+          "elbow_drift": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 35,
+            "confusion_matrix": {
+              "tn": 109,
+              "fp": 0,
+              "fn": 0,
+              "tp": 35
+            }
+          },
+          "body_swing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21,
+            "confusion_matrix": {
+              "tn": 123,
+              "fp": 0,
+              "fn": 0,
+              "tp": 21
+            }
+          },
+          "incomplete_rom": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 31,
+            "confusion_matrix": {
+              "tn": 113,
+              "fp": 0,
+              "fn": 0,
+              "tp": 31
+            }
+          },
+          "excessive_speed": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 38,
+            "confusion_matrix": {
+              "tn": 106,
+              "fp": 0,
+              "fn": 0,
+              "tp": 38
+            }
+          }
+        },
+        "macro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "exact_match": 1.0,
+        "n": 144,
+        "false_feedback_rate": 0.0
+      },
+      "test": {
+        "per_class": {
+          "elbow_drift": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 26,
+            "confusion_matrix": {
+              "tn": 118,
+              "fp": 0,
+              "fn": 0,
+              "tp": 26
+            }
+          },
+          "body_swing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 33,
+            "confusion_matrix": {
+              "tn": 111,
+              "fp": 0,
+              "fn": 0,
+              "tp": 33
+            }
+          },
+          "incomplete_rom": {
+            "precision": 0.8611111111111112,
+            "recall": 0.96875,
+            "f1": 0.9117647058823529,
+            "support": 32,
+            "confusion_matrix": {
+              "tn": 107,
+              "fp": 5,
+              "fn": 1,
+              "tp": 31
+            }
+          },
+          "excessive_speed": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21,
+            "confusion_matrix": {
+              "tn": 123,
+              "fp": 0,
+              "fn": 0,
+              "tp": 21
+            }
+          }
+        },
+        "macro_f1": 0.9779411764705882,
+        "macro_precision": 0.9652777777777778,
+        "macro_recall": 0.9921875,
+        "exact_match": 0.9583333333333334,
+        "n": 144,
+        "false_feedback_rate": 0.05263157894736842
+      },
+      "cross_validation": {
+        "macro_f1": 0.9851777891298628,
+        "per_class_f1": {
+          "elbow_drift": 1.0,
+          "body_swing": 1.0,
+          "incomplete_rom": 0.9461756373937678,
+          "excessive_speed": 0.994535519125683
+        }
+      }
+    },
+    "xgboost": {
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 4,
+        "learning_rate": 0.08,
+        "subsample": 0.9,
+        "colsample_bytree": 0.9,
+        "eval_metric": "logloss",
+        "n_jobs": 2,
+        "random_state": 42,
+        "verbosity": 0
+      },
+      "thresholds": {
+        "elbow_drift": 0.49999999999999994,
+        "body_swing": 0.49999999999999994,
+        "incomplete_rom": 0.3,
+        "excessive_speed": 0.49999999999999994
+      },
+      "validation": {
+        "per_class": {
+          "elbow_drift": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 35,
+            "confusion_matrix": {
+              "tn": 109,
+              "fp": 0,
+              "fn": 0,
+              "tp": 35
+            }
+          },
+          "body_swing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21,
+            "confusion_matrix": {
+              "tn": 123,
+              "fp": 0,
+              "fn": 0,
+              "tp": 21
+            }
+          },
+          "incomplete_rom": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 31,
+            "confusion_matrix": {
+              "tn": 113,
+              "fp": 0,
+              "fn": 0,
+              "tp": 31
+            }
+          },
+          "excessive_speed": {
+            "precision": 1.0,
+            "recall": 0.9736842105263158,
+            "f1": 0.9866666666666667,
+            "support": 38,
+            "confusion_matrix": {
+              "tn": 106,
+              "fp": 0,
+              "fn": 1,
+              "tp": 37
+            }
+          }
+        },
+        "macro_f1": 0.9966666666666667,
+        "macro_precision": 1.0,
+        "macro_recall": 0.993421052631579,
+        "exact_match": 0.9930555555555556,
+        "n": 144,
+        "false_feedback_rate": 0.0
+      },
+      "test": {
+        "per_class": {
+          "elbow_drift": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 26,
+            "confusion_matrix": {
+              "tn": 118,
+              "fp": 0,
+              "fn": 0,
+              "tp": 26
+            }
+          },
+          "body_swing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 33,
+            "confusion_matrix": {
+              "tn": 111,
+              "fp": 0,
+              "fn": 0,
+              "tp": 33
+            }
+          },
+          "incomplete_rom": {
+            "precision": 0.8648648648648649,
+            "recall": 1.0,
+            "f1": 0.927536231884058,
+            "support": 32,
+            "confusion_matrix": {
+              "tn": 107,
+              "fp": 5,
+              "fn": 0,
+              "tp": 32
+            }
+          },
+          "excessive_speed": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21,
+            "confusion_matrix": {
+              "tn": 123,
+              "fp": 0,
+              "fn": 0,
+              "tp": 21
+            }
+          }
+        },
+        "macro_f1": 0.9818840579710145,
+        "macro_precision": 0.9662162162162162,
+        "macro_recall": 1.0,
+        "exact_match": 0.9652777777777778,
+        "n": 144,
+        "false_feedback_rate": 0.05263157894736842
+      },
+      "cross_validation": {
+        "macro_f1": 0.9897723731879144,
+        "per_class_f1": {
+          "elbow_drift": 0.9975669099756691,
+          "body_swing": 1.0,
+          "incomplete_rom": 0.9696969696969697,
+          "excessive_speed": 0.9918256130790191
+        }
+      }
+    }
+  },
+  "tuning": null,
+  "rf_feature_importance": [
+    [
+      "active_duration",
+      0.07819076017565524
+    ],
+    [
+      "shoulder_disp",
+      0.06749899957038476
+    ],
+    [
+      "torso_angle_range",
+      0.06670284732793241
+    ],
+    [
+      "elbow_angle_range",
+      0.062132933491811176
+    ],
+    [
+      "shoulder_angle_max",
+      0.05976341516049383
+    ],
+    [
+      "shoulder_angle_range",
+      0.05957722816986759
+    ],
+    [
+      "shoulder_disp_x",
+      0.05944686565575317
+    ],
+    [
+      "elbow_perp_range",
+      0.05806855920563659
+    ],
+    [
+      "torso_angle_maxdev",
+      0.057082730260959065
+    ],
+    [
+      "curl_time",
+      0.0540123148368683
+    ],
+    [
+      "elbow_perp_maxdev",
+      0.04765250920237181
+    ],
+    [
+      "accel_rms",
+      0.04348972683301254
+    ],
+    [
+      "elbow_along_range",
+      0.03843328173697852
+    ],
+    [
+      "vel_peak",
+      0.03411148282446635
+    ],
+    [
+      "return_time",
+      0.032022786870501155
+    ],
+    [
+      "elbow_angle_max",
+      0.0241587032397771
+    ],
+    [
+      "vel_mean_abs",
+      0.023043959861891648
+    ],
+    [
+      "curl_vel_mean",
+      0.019922288774336716
+    ],
+    [
+      "wrist_along_min",
+      0.019132243100565487
+    ],
+    [
+      "elbow_angle_min",
+      0.01901982478383875
+    ],
+    [
+      "return_vel_mean",
+      0.018559682054299104
+    ],
+    [
+      "wrist_perp_range",
+      0.016694190782260303
+    ],
+    [
+      "shoulder_disp_y",
+      0.013536808750498841
+    ],
+    [
+      "elbow_angle_end",
+      0.012674801632720093
+    ],
+    [
+      "elbow_angle_start",
+      0.009482899645735733
+    ],
+    [
+      "curl_return_ratio",
+      0.003430722125325433
+    ],
+    [
+      "hip_disp",
+      0.0021574339260583258
+    ]
+  ]
+}

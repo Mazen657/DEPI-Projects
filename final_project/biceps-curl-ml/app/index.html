@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biceps Curl ML — Camera Test</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<div class="app">
+
+    <header>
+        <div>
+            <h1>Biceps Curl ML</h1>
+            <p>Real-time camera testing dashboard</p>
+        </div>
+
+        <div class="status">
+            <span id="connectionDot"></span>
+            <span id="connectionStatus">Disconnected</span>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- CAMERA -->
+        <section class="camera-panel">
+
+            <div class="camera-wrapper">
+
+                <video
+                    id="camera"
+                    autoplay
+                    playsinline
+                    muted>
+                </video>
+
+                <canvas id="overlay"></canvas>
+
+                <div id="cameraMessage" class="camera-message">
+                    Camera not started
+                </div>
+
+                <div class="live-badge">
+                    <span></span> LIVE
+                </div>
+
+            </div>
+
+            <div class="controls">
+
+                <button id="startCamera">
+                    Start Camera
+                </button>
+
+                <button id="startAnalysis" disabled>
+                    Start Analysis
+                </button>
+
+                <button id="stopAnalysis" disabled>
+                    Stop Analysis
+                </button>
+
+                <button id="stopCamera" disabled>
+                    Stop Camera
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- DASHBOARD -->
+        <aside class="dashboard">
+
+            <div class="card">
+
+                <div class="card-title">
+                    SESSION
+                </div>
+
+                <div class="big-metric">
+
+                    <span class="label">
+                        Repetitions
+                    </span>
+
+                    <span id="reps">
+                        0
+                    </span>
+
+                </div>
+
+                <div class="score">
+
+                    <div>
+                        <span>Quality</span>
+                        <strong id="score">—</strong>
+                    </div>
+
+                    <div>
+                        <span>Arm</span>
+                        <strong id="arm">—</strong>
+                    </div>
+
+                    <div>
+                        <span>Confidence</span>
+                        <strong id="confidence">—</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-title">
+                    PERFORMANCE
+                </div>
+
+                <div class="stats">
+
+                    <div>
+                        <span>Camera FPS</span>
+                        <strong id="cameraFps">0</strong>
+                    </div>
+
+                    <div>
+                        <span>Processing FPS</span>
+                        <strong id="processingFps">0</strong>
+                    </div>
+
+                    <div>
+                        <span>Latency</span>
+                        <strong id="latency">—</strong>
+                    </div>
+
+                    <div>
+                        <span>Frames Sent</span>
+                        <strong id="framesSent">0</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-title">
+                    FORM
+                </div>
+
+                <div id="formStatus" class="form-status">
+                    Waiting for analysis
+                </div>
+
+                <div id="errors" class="errors">
+                    —
+                </div>
+
+            </div>
+
+
+            <div class="card feedback-card">
+
+                <div class="card-title">
+                    FEEDBACK
+                </div>
+
+                <div id="feedback">
+                    Start analysis to receive feedback.
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-title">
+                    ANGLES
+                </div>
+
+                <div class="angles">
+
+                    <div>
+                        <span>Elbow</span>
+                        <strong id="elbowAngle">—</strong>
+                    </div>
+
+                    <div>
+                        <span>Shoulder</span>
+                        <strong id="shoulderAngle">—</strong>
+                    </div>
+
+                    <div>
+                        <span>Torso</span>
+                        <strong id="torsoAngle">—</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+    <section class="debug">
+
+        <button id="toggleDebug">
+            Developer Data
+        </button>
+
+        <pre id="debugOutput"></pre>
+
+    </section>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

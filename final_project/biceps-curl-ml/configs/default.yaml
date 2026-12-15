@@ -1,0 +1,76 @@
+protocol_version: "1.0"
+exercise: biceps_curl
+classes: [elbow_drift, body_swing, incomplete_rom, excessive_speed]
+
+pose:
+  backend: mediapipe
+  min_visibility: 0.5            # every joint of the tracked arm must exceed this
+  side: auto                     # auto | left | right
+  side_lock_frames: 5            # valid frames used to lock the tracked arm
+  model_complexity: 1
+  min_detection_confidence: 0.5
+  min_tracking_confidence: 0.5
+  landmarker_model_path: models/pose/pose_landmarker_lite.task   # only for new MediaPipe Tasks API
+  low_confidence_frames_before_warning: 3
+
+features:
+  version: "1.0"
+  smoothing_window: 5
+  min_frames: 6
+
+reps:
+  ema_alpha: 0.5
+  drop_delta: 20.0               # deg drop from the top that starts a curl
+  rise_delta: 20.0               # deg rise from the bottom that starts the return
+  count_flex_angle: 125.0        # must reach at most this elbow angle to count
+  return_angle: 130.0            # must come back to at least this angle to count
+  crest_hold_seconds: 0.3
+  min_rep_seconds: 0.6
+  max_rep_seconds: 12.0
+
+model:
+  path: models/classifier/model.joblib
+  default_threshold: 0.5
+  thresholds: {}                 # per-class overrides, e.g. {elbow_drift: 0.6}
+  allow_rule_based_fallback: true
+
+rule_based:                      # used only when no trained model file exists
+  elbow_perp_maxdev: {center: 0.20, scale: 0.04}
+  torso_angle_range: {center: 7.0, scale: 1.5}
+  elbow_angle_min: {center: 72.0, scale: 6.0}
+  elbow_angle_max: {center: 152.0, scale: 4.0}
+  active_duration: {center: 1.7, scale: 0.15}
+
+scoring:
+  weights: {range_of_motion: 0.30, elbow_stability: 0.25, body_stability: 0.25, movement_control: 0.20}
+  rom: {flex_good: 60.0, flex_bad: 115.0, ext_good: 160.0, ext_bad: 120.0, flex_weight: 0.6}
+  elbow: {ok: 0.08, bad: 0.35}
+  body: {ok: 3.0, bad: 18.0}
+  control: {bad_duration: 0.7, good_duration: 1.7}
+  ml_penalty: 0.5                # max fraction removed from a component by its error probability
+  good_rep_score: 80
+  status_bands: {good: 80, fair: 60}
+
+feedback:
+  cooldown_seconds: 8.0          # same message is not repeated within this time
+  hold_seconds: 4.0              # how long a message stays on screen
+  window: 1                      # an error must appear in >= min_hits of the last `window` reps
+  min_hits: 1
+  positive_message: "Good rep. Keep it up."
+  priority: [elbow_drift, body_swing, incomplete_rom, excessive_speed]
+  messages:
+    elbow_drift: "Keep your elbows closer to your body."
+    body_swing: "Keep your body stable and avoid swinging."
+    incomplete_rom: "Use a fuller range of motion."
+    excessive_speed: "Slow down and control the movement."
+
+api:
+  allow_client_landmarks: false  # accept pre-computed landmarks instead of images (testing / on-device pose)
+  max_sessions: 100
+  session_ttl_seconds: 1800
+  frame_queue_size: 2            # older frames are dropped when the server falls behind
+
+performance:
+  max_latency_ms: 100
+  target_fps: [10, 15]
+  feedback_latency_ms: 500
