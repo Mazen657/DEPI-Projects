@@ -1,0 +1,15 @@
+== female 60kg maintain: kcal 1784.8/1803.3, protein 96.5/96.0, within10=True
+  breakfast: Egg, whole, fried no added fat 70g; Oatmeal, regular or quick, made with milk, no added fat 245g; Cabbage, green, raw 60g; Orange, raw 90g
+  lunch: Chicken breast, grilled without sauce, skin not eaten 65g; Rice, brown, cooked, no added fat 205g; Green peas, frozen, cooked with oil 90g; Hummus, plain 70g
+  dinner: Beef, ground 90g; Potato, baked, peel not eaten 290g; Eggplant, cooked, fat added 60g
+  snacks: Milk, fat free (skim) 205g; Mango, raw 70g; Mixed nuts, with peanuts, unsalted 10g
+== male 80kg maintain: kcal 2735.6/2739.6, protein 126.4/126.7, within10=True
+  breakfast: Egg, whole, fried with butter 70g; Oatmeal, regular or quick, made with milk, no added fat 400g; Cucumber, raw 65g; Pear, raw 140g
+  lunch: Rabbit 70g; Rice, brown, cooked, no added fat 370g; Green peas, fresh, cooked, no added fat 135g; Tahini 35g
+  dinner: Beef, ground 85g; Potato, baked, peel not eaten 400g; Broccoli, fresh, cooked, no added fat 100g; Hummus, plain 75g
+  snacks: Buttermilk 305g; Raisins 25g; Walnuts, excluding honey roasted 10g
+== female 85kg lose: kcal 1444.5/1459.4, protein 122.8/122.5, within10=True
+  breakfast: Cheese, cottage, creamed, large or small curd 225g; Oatmeal, regular or quick, made with water, no added fat 170g; Cabbage, green, raw 60g
+  lunch: Liver, beef 120g; Roll, whole wheat 75g; Spinach, frozen, cooked, no added fat 125g; Olive oil 5g
+  dinner: Fish, tilapia, grilled 105g; Pasta, cooked 95g; Turnip greens, fresh, cooked, no added fat 70g; Hummus, plain 50g
+  snacks: Yogurt, Greek, nonfat milk, plain 100g; Grapes, raw 40g; Sunflower seeds, plain, unsalted 10g

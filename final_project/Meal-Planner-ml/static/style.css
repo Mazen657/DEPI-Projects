@@ -1,0 +1,13 @@
+@font-face{font-family:Cairo;src:url(Cairo.ttf)}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#222;font-family:Cairo,Tahoma,sans-serif}
+main{max-width:900px;margin:auto;padding:16px}h1,h2{color:#0f7b5f;margin:.3em 0}
+.card{background:#f3f4f4;border-radius:16px;box-shadow:0 2px 8px #0001;padding:16px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.meals{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}.meals .card{margin:0}
+input:not([type=checkbox]),select{display:block;width:100%;padding:8px;font:inherit;border:1px solid #ccc;border-radius:8px}
+fieldset{grid-column:1/-1;border:0;padding:0}.check{display:inline-block;margin-inline-end:12px}
+button{background:#0f7b5f;color:#fff;border:0;border-radius:8px;padding:8px 16px;font:inherit;cursor:pointer;margin:4px 0}
+.bar{height:10px;background:#ddd;border-radius:5px;overflow:hidden}.bar i{display:block;height:100%}
+.green{background:#1e9e5a}.amber{background:#e5a000}.red{background:#d33}
+.food{border-top:1px solid #ddd;padding:8px 0}small,.note{display:block;color:#666}
+.error{background:#fdecec;color:#a11;border-radius:16px;padding:12px}

@@ -1,0 +1,299 @@
+[
+ {
+  "id": "koshari",
+  "name_ar": "كشري",
+  "label": "calculated from recipe",
+  "batch_g": 1105,
+  "recipe_g": {
+   "Rice, white, cooked, no added fat": 300,
+   "Pasta, cooked": 200,
+   "Lentils, from dried, no added fat": 200,
+   "Chickpeas, from dried, no added fat": 80,
+   "Tomato sauce, for use with vegetables": 200,
+   "Onions, cooked, no added fat": 60,
+   "Vegetable oil, NFS": 40,
+   "Garlic, raw": 10,
+   "Vinegar": 15
+  },
+  "per_100g": {
+   "kcal": 151.59,
+   "protein_g": 4.25,
+   "fat_g": 5.24,
+   "carbs_g": 21.8,
+   "fiber_g": 2.66
+  },
+  "note": ""
+ },
+ {
+  "id": "molokhia",
+  "name_ar": "ملوخية",
+  "label": "calculated from recipe",
+  "batch_g": 940,
+  "recipe_g": {
+   "Bitter melon, horseradish, jute, or radish leaves, cooked": 300,
+   "Soup, broth": 600,
+   "Garlic, raw": 15,
+   "Ghee, clarified butter": 25
+  },
+  "per_100g": {
+   "kcal": 47.28,
+   "protein_g": 1.8,
+   "fat_g": 3.67,
+   "carbs_g": 2.67,
+   "fiber_g": 0.62
+  },
+  "note": "jute leaves use USDA's combined 'bitter melon, horseradish, jute, or radish leaves' entry"
+ },
+ {
+  "id": "mahshi_cabbage",
+  "name_ar": "محشي كرنب",
+  "label": "calculated from recipe",
+  "batch_g": 1180,
+  "recipe_g": {
+   "Cabbage, green, cooked, no added fat": 400,
+   "Rice, white, cooked, no added fat": 400,
+   "Tomato sauce, for use with vegetables": 200,
+   "Onions, cooked, no added fat": 80,
+   "Parsley, raw": 30,
+   "Cilantro, raw": 30,
+   "Vegetable oil, NFS": 40
+  },
+  "per_100g": {
+   "kcal": 107.4,
+   "protein_g": 1.54,
+   "fat_g": 4.65,
+   "carbs_g": 14.78,
+   "fiber_g": 1.41
+  },
+  "note": ""
+ },
+ {
+  "id": "hawawshi",
+  "name_ar": "حواوشي",
+  "label": "calculated from recipe",
+  "batch_g": 535,
+  "recipe_g": {
+   "Bread, pita": 200,
+   "Beef, ground": 200,
+   "Onions, raw": 60,
+   "Peppers, sweet, green, raw": 40,
+   "Parsley, raw": 20,
+   "Vegetable oil, NFS": 15
+  },
+  "per_100g": {
+   "kcal": 232.93,
+   "protein_g": 13.21,
+   "fat_g": 9.59,
+   "carbs_g": 22.37,
+   "fiber_g": 1.2
+  },
+  "note": "US pita stands in for baladi bread; baking moisture loss is not modelled"
+ },
+ {
+  "id": "rice_with_milk",
+  "name_ar": "أرز باللبن",
+  "label": "calculated from recipe",
+  "batch_g": 870,
+  "recipe_g": {
+   "Rice, white, cooked, no added fat": 200,
+   "Milk, whole": 600,
+   "Sugar, white, granulated or lump": 70
+  },
+  "per_100g": {
+   "kcal": 103.99,
+   "protein_g": 2.87,
+   "fat_g": 2.3,
+   "carbs_g": 17.64,
+   "fiber_g": 0.09
+  },
+  "note": ""
+ },
+ {
+  "id": "bamia_with_meat",
+  "name_ar": "بامية باللحمة",
+  "label": "calculated from recipe",
+  "batch_g": 910,
+  "recipe_g": {
+   "Okra, frozen, cooked, no added fat": 400,
+   "Beef, stew meat": 200,
+   "Tomato sauce, for use with vegetables": 200,
+   "Onions, cooked, no added fat": 80,
+   "Garlic, raw": 10,
+   "Ghee, clarified butter": 20
+  },
+  "per_100g": {
+   "kcal": 115.73,
+   "protein_g": 7.25,
+   "fat_g": 7.03,
+   "carbs_g": 6.74,
+   "fiber_g": 1.26
+  },
+  "note": ""
+ },
+ {
+  "id": "lentil_soup",
+  "name_ar": "شوربة عدس",
+  "label": "calculated from recipe",
+  "batch_g": 905,
+  "recipe_g": {
+   "Lentils, from dried, no added fat": 300,
+   "Water, NFS": 450,
+   "Onions, cooked, no added fat": 60,
+   "Carrots, fresh, cooked, no added fat": 80,
+   "Ghee, clarified butter": 15
+  },
+  "per_100g": {
+   "kcal": 60.18,
+   "protein_g": 3.15,
+   "fat_g": 1.81,
+   "carbs_g": 8.3,
+   "fiber_g": 3.03
+  },
+  "note": ""
+ },
+ {
+  "id": "foul_with_oil",
+  "name_ar": "فول بالزيت والليمون",
+  "label": "calculated from recipe",
+  "batch_g": 405,
+  "recipe_g": {
+   "Fava beans, cooked": 300,
+   "Olive oil": 20,
+   "Lemon juice, 100%, freshly squeezed": 20,
+   "Tomatoes, raw": 60,
+   "Garlic, raw": 5
+  },
+  "per_100g": {
+   "kcal": 169.52,
+   "protein_g": 5.45,
+   "fat_g": 10.1,
+   "carbs_g": 14.81,
+   "fiber_g": 3.93
+  },
+  "note": ""
+ },
+ {
+  "id": "shakshouka",
+  "name_ar": "شكشوكة",
+  "label": "calculated from recipe",
+  "batch_g": 580,
+  "recipe_g": {
+   "Egg, whole, boiled or poached": 200,
+   "Tomatoes, fresh, cooked": 250,
+   "Onions, cooked, no added fat": 60,
+   "Peppers, green, cooked": 50,
+   "Vegetable oil, NFS": 20
+  },
+  "per_100g": {
+   "kcal": 110.81,
+   "protein_g": 4.94,
+   "fat_g": 8.61,
+   "carbs_g": 3.91,
+   "fiber_g": 0.93
+  },
+  "note": ""
+ },
+ {
+  "id": "egyptian_salad",
+  "name_ar": "سلطة بلدي",
+  "label": "calculated from recipe",
+  "batch_g": 505,
+  "recipe_g": {
+   "Tomatoes, raw": 200,
+   "Cucumber, raw": 200,
+   "Onions, raw": 50,
+   "Parsley, raw": 20,
+   "Lemon juice, 100%, freshly squeezed": 20,
+   "Vegetable oil, NFS": 15
+  },
+  "per_100g": {
+   "kcal": 47.05,
+   "protein_g": 0.79,
+   "fat_g": 3.21,
+   "carbs_g": 4.13,
+   "fiber_g": 0.98
+  },
+  "note": ""
+ },
+ {
+  "id": "pasta_minced_meat",
+  "name_ar": "مكرونة باللحمة المفرومة",
+  "label": "calculated from recipe",
+  "batch_g": 975,
+  "recipe_g": {
+   "Pasta, cooked": 500,
+   "Beef, ground": 200,
+   "Tomato sauce, for use with vegetables": 200,
+   "Onions, cooked, no added fat": 60,
+   "Vegetable oil, NFS": 15
+  },
+  "per_100g": {
+   "kcal": 172.12,
+   "protein_g": 8.37,
+   "fat_g": 6.73,
+   "carbs_g": 18.89,
+   "fiber_g": 1.17
+  },
+  "note": ""
+ },
+ {
+  "id": "baba_ghanoush",
+  "name_ar": "بابا غنوج",
+  "label": "calculated from recipe",
+  "batch_g": 383,
+  "recipe_g": {
+   "Eggplant, cooked, no added fat": 300,
+   "Tahini": 50,
+   "Lemon juice, 100%, freshly squeezed": 25,
+   "Garlic, raw": 8
+  },
+  "per_100g": {
+   "kcal": 116.56,
+   "protein_g": 3.56,
+   "fat_g": 8.32,
+   "carbs_g": 7.83,
+   "fiber_g": 3.68
+  },
+  "note": ""
+ },
+ {
+  "id": "white_beans_stew",
+  "name_ar": "فاصوليا بيضاء بالصلصة",
+  "label": "calculated from recipe",
+  "batch_g": 680,
+  "recipe_g": {
+   "White beans, from dried, no added fat": 400,
+   "Tomato sauce, for use with vegetables": 200,
+   "Onions, cooked, no added fat": 60,
+   "Ghee, clarified butter": 20
+  },
+  "per_100g": {
+   "kcal": 141.68,
+   "protein_g": 5.95,
+   "fat_g": 4.95,
+   "carbs_g": 19.19,
+   "fiber_g": 4.06
+  },
+  "note": ""
+ },
+ {
+  "id": "rice_with_lentils",
+  "name_ar": "أرز بالعدس",
+  "label": "calculated from recipe",
+  "batch_g": 595,
+  "recipe_g": {
+   "Rice, white, cooked, no added fat": 300,
+   "Lentils, from dried, no added fat": 200,
+   "Onions, cooked, fat added": 80,
+   "Vegetable oil, NFS": 15
+  },
+  "per_100g": {
+   "kcal": 136.2,
+   "protein_g": 4.53,
+   "fat_g": 3.21,
+   "carbs_g": 22.27,
+   "fiber_g": 3.11
+  },
+  "note": ""
+ }
+]

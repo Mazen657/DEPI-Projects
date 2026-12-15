@@ -1,0 +1,150 @@
+{
+  "planner": {
+    "plans": 54,
+    "share_within_10pct_kcal_and_protein": 0.9814814814814815,
+    "kcal": {
+      "median_abs_error_pct": 1.15,
+      "p95": 8.419999999999993,
+      "max": 16.3
+    },
+    "protein_g": {
+      "median_abs_error_pct": 0.7,
+      "p95": 2.904999999999998,
+      "max": 5.9
+    },
+    "fat_g": {
+      "median_abs_error_pct": 2.6,
+      "p95": 9.779999999999996,
+      "max": 15.3
+    },
+    "carbs_g": {
+      "median_abs_error_pct": 2.9,
+      "p95": 12.469999999999999,
+      "max": 21.2
+    },
+    "meal_kcal_abs_error_pct": {
+      "median": 1.3549963834353973,
+      "p95": 10.718385294356677
+    }
+  },
+  "baseline_one_random_combination": {
+    "plans": 54,
+    "share_within_10pct_kcal_and_protein": 0.3333333333333333,
+    "kcal": {
+      "median_abs_error_pct": 8.9,
+      "p95": 31.679999999999982,
+      "max": 35.2
+    },
+    "protein_g": {
+      "median_abs_error_pct": 6.5,
+      "p95": 21.935,
+      "max": 30.0
+    },
+    "fat_g": {
+      "median_abs_error_pct": 15.55,
+      "p95": 46.429999999999964,
+      "max": 54.9
+    },
+    "carbs_g": {
+      "median_abs_error_pct": 14.25,
+      "p95": 42.15499999999996,
+      "max": 53.8
+    },
+    "meal_kcal_abs_error_pct": {
+      "median": 9.493505209451609,
+      "p95": 42.208753539794934
+    }
+  },
+  "vegetarian": {
+    "plans": 54,
+    "share_within_10pct_kcal_and_protein": 0.8518518518518519,
+    "kcal": {
+      "median_abs_error_pct": 1.5,
+      "p95": 6.164999999999989,
+      "max": 9.0
+    },
+    "protein_g": {
+      "median_abs_error_pct": 2.8499999999999996,
+      "p95": 17.035,
+      "max": 19.5
+    },
+    "fat_g": {
+      "median_abs_error_pct": 2.2,
+      "p95": 9.944999999999995,
+      "max": 20.1
+    },
+    "carbs_g": {
+      "median_abs_error_pct": 5.800000000000001,
+      "p95": 43.114999999999995,
+      "max": 48.8
+    },
+    "meal_kcal_abs_error_pct": {
+      "median": 1.3534500404308036,
+      "p95": 8.501418305597586
+    }
+  },
+  "no_pork": {
+    "plans": 54,
+    "share_within_10pct_kcal_and_protein": 0.9814814814814815,
+    "kcal": {
+      "median_abs_error_pct": 1.15,
+      "p95": 8.419999999999993,
+      "max": 16.3
+    },
+    "protein_g": {
+      "median_abs_error_pct": 0.7,
+      "p95": 2.904999999999998,
+      "max": 5.9
+    },
+    "fat_g": {
+      "median_abs_error_pct": 2.6,
+      "p95": 9.779999999999996,
+      "max": 15.3
+    },
+    "carbs_g": {
+      "median_abs_error_pct": 2.9,
+      "p95": 12.469999999999999,
+      "max": 21.2
+    },
+    "meal_kcal_abs_error_pct": {
+      "median": 1.3549963834353973,
+      "p95": 10.718385294356677
+    }
+  },
+  "variety_full": {
+    "distinct_food_share": 0.7116030267425987,
+    "distinct_cluster_per_item": 0.48861665545339017,
+    "share_within_tolerance": 0.7959183673469388
+  },
+  "variety_no_cluster_penalty": {
+    "distinct_food_share": 0.698985246176589,
+    "distinct_cluster_per_item": 0.45556178515362195,
+    "share_within_tolerance": 0.826530612244898
+  },
+  "variety_no_memory": {
+    "distinct_food_share": 0.5170115087868785,
+    "distinct_cluster_per_item": 0.4648071316438663,
+    "share_within_tolerance": 0.9897959183673469
+  },
+  "clustering": {
+    "rows": 5313,
+    "k_used": 8,
+    "silhouette_by_k": {
+      "4": 0.2736535403743936,
+      "5": 0.27757202460848135,
+      "6": 0.2716501229346181,
+      "7": 0.2620619721816056,
+      "8": 0.2595874407665892,
+      "9": 0.24652813332387027,
+      "10": 0.24780622383182452,
+      "11": 0.2587344605454069,
+      "12": 0.2615545249902029
+    },
+    "seed_stability_ARI_min": 0.7406109574091463,
+    "NMI_with_WWEIA_category": 0.36023955258986673
+  },
+  "nearest_neighbours": {
+    "same_category_share_at_10": 0.35503482025221156,
+    "chance": 0.0137828194440769
+  }
+}

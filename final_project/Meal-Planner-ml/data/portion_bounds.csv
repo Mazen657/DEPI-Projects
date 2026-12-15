@@ -1,0 +1,151 @@
+fdc_id,description,min_g,max_g,basis
+2707367,"Fava beans, cooked",100,250,proposed
+2707408,Falafel,30,90,owner
+2707154,"Egg, whole, boiled or poached",50,150,proposed
+2707158,"Egg, whole, fried with oil",50,150,proposed
+2707159,"Egg, whole, fried with butter",50,150,proposed
+2707156,"Egg, whole, fried no added fat",50,150,proposed
+2705714,"Cheese, Feta",30,60,proposed
+2705747,"Cheese, cottage, NFS",30,100,owner
+2705756,"Cheese, cottage, low fat",30,100,owner
+2705723,"Cheese, Mozzarella, part skim",30,60,proposed
+2705709,"Cheese, Cheddar",30,60,proposed
+2705418,"Yogurt, whole milk, plain",100,250,proposed
+2705419,"Yogurt, low fat milk, plain",100,250,proposed
+2705420,"Yogurt, nonfat milk, plain",100,250,proposed
+2705423,"Yogurt, Greek, low fat milk, plain",100,250,proposed
+2705424,"Yogurt, Greek, nonfat milk, plain",100,250,proposed
+2705968,"Chicken breast, grilled without sauce, skin not eaten",80,200,proposed
+2705956,"Chicken breast, baked, broiled, or roasted, skin not eaten, from raw",80,200,proposed
+2705966,"Chicken breast, stewed, skin not eaten",80,200,proposed
+2705985,"Chicken leg, drumstick and thigh, baked or broiled, skin not eaten",80,200,proposed
+2705989,"Chicken leg, drumstick and thigh, stewed, skin not eaten",80,200,proposed
+2705991,"Chicken leg, drumstick and thigh, grilled without sauce, skin not eaten",80,200,proposed
+2706140,"Duck, roasted, skin not eaten",80,180,proposed
+2705912,Rabbit,80,180,proposed
+2705849,"Beef, stew meat",80,180,proposed
+2705847,"Beef, roast",80,180,proposed
+2705831,"Beef, steak, round",80,180,proposed
+2705854,"Beef, ground",80,180,proposed
+2705906,"Lamb, chop",80,180,proposed
+2706153,"Liver, beef",60,150,proposed
+2706154,"Liver, chicken",60,150,proposed
+2706319,"Fish, tilapia, baked or broiled",100,220,proposed
+2706320,"Fish, tilapia, grilled",100,220,proposed
+2706269,"Fish, mullet",100,220,proposed
+2706265,"Fish, mackerel, grilled",100,220,proposed
+2706286,"Fish, salmon, baked or broiled",100,220,proposed
+2706293,"Fish, sardines, canned",60,150,proposed
+2706311,"Fish, tuna, canned",60,150,proposed
+2706362,"Shrimp, grilled",80,200,proposed
+2706363,"Shrimp, steamed or boiled",80,200,proposed
+2707425,"Lentils, from dried, no added fat",100,250,proposed
+2707424,"Lentils, from dried, fat added",100,250,proposed
+2707416,"Chickpeas, from dried, no added fat",100,250,proposed
+2707354,"White beans, from dried, fat added",100,250,proposed
+2707381,"Kidney beans, from dried, no added fat",100,250,proposed
+2707730,"Bread, pita, whole wheat",50,150,owner
+2707616,"Bread, pita",50,150,owner
+2707709,"Bread, whole wheat",50,150,owner
+2707598,"Bread, white",50,150,owner
+2707654,"Roll, white, soft",50,150,owner
+2707749,"Roll, whole wheat",50,150,owner
+2708383,"Oatmeal, regular or quick, made with milk, no added fat",150,300,proposed
+2708381,"Oatmeal, regular or quick, made with water, no added fat",150,300,proposed
+2708453,"Cereal, corn flakes, plain",30,60,proposed
+2708456,"Cereal, bran flakes, plain",30,60,proposed
+2708404,"Rice, white, cooked, made with oil",100,250,owner
+2708408,"Rice, white, cooked, no added fat",100,250,owner
+2708414,"Rice, brown, cooked, no added fat",100,250,owner
+2708357,"Pasta, cooked",100,250,proposed
+2708358,"Pasta, whole grain, cooked",100,250,proposed
+2708352,"Noodles, cooked",100,250,proposed
+2708438,"Bulgur, no added fat",100,250,proposed
+2708441,"Couscous, plain, cooked",100,250,proposed
+2709388,"Potato, boiled, from fresh, peel not eaten, no added fat",100,250,owner
+2709412,"Potato, roasted, from fresh, peel not eaten, made with oil",100,250,owner
+2709384,"Potato, baked, peel not eaten",100,250,owner
+2709699,"Sweet potato, baked, no added fat",100,250,proposed
+2709702,"Sweet potato, boiled, no added fat",100,250,proposed
+2709719,"Tomatoes, raw",60,200,proposed
+2709784,"Cucumber, raw",60,200,proposed
+2709789,"Lettuce, raw",30,100,proposed
+2709590,"Romaine lettuce, raw",30,100,proposed
+2709791,"Lettuce, arugula, raw",30,100,proposed
+2709660,"Carrots, raw",50,150,proposed
+2709800,"Peppers, sweet, green, raw",50,150,proposed
+2709947,"Okra, fresh, cooked, fat added",80,200,proposed
+2709945,"Okra, frozen, cooked, no added fat",80,200,proposed
+2709930,"Eggplant, cooked, fat added",80,200,proposed
+2709929,"Eggplant, cooked, no added fat",80,200,proposed
+2709618,"Spinach, fresh, cooked with oil",80,200,proposed
+2709616,"Spinach, frozen, cooked, no added fat",80,200,proposed
+2709859,"Green beans, fresh, cooked with oil",80,200,proposed
+2709852,"Green beans, fresh, cooked, no added fat",80,200,proposed
+2709968,"Green peas, frozen, cooked with oil",80,200,proposed
+2709689,"Peas and carrots, frozen, cooked, fat added",80,200,proposed
+2709664,"Carrots, fresh, cooked, no added fat",80,200,proposed
+2709897,"Cauliflower, fresh, cooked, no added fat",80,200,proposed
+2709902,"Cauliflower, fresh, cooked with oil",80,200,proposed
+2709889,"Cabbage, green, cooked, no added fat",80,200,proposed
+2709872,"Beets, fresh, cooked, no added fat",80,200,proposed
+2709976,"Peppers, green, cooked",80,200,proposed
+2709721,"Tomatoes, fresh, cooked",80,200,proposed
+2709645,"Broccoli, fresh, cooked, no added fat",80,200,proposed
+2709634,"Turnip greens, fresh, cooked, no added fat",80,200,proposed
+2709224,"Banana, raw",80,150,proposed
+2709215,"Apple, raw",80,200,proposed
+2709171,"Orange, raw",80,200,proposed
+2709175,"Tangerine, raw",80,200,proposed
+2709237,"Grapes, raw",80,200,proposed
+2709238,"Guava, raw",80,200,proposed
+2709242,"Mango, raw",80,200,proposed
+2709283,"Strawberries, raw",80,200,proposed
+2709270,"Watermelon, raw",150,300,proposed
+2709226,"Cantaloupe, raw",150,300,proposed
+2709249,"Peach, raw",80,200,proposed
+2709221,"Apricot, raw",80,200,proposed
+2709235,"Fig, raw",80,200,proposed
+2709265,"Plum, raw",80,200,proposed
+2709267,"Pomegranate, raw",80,200,proposed
+2709203,Date,20,50,proposed
+2709254,"Pear, raw",80,200,proposed
+2709165,"Grapefruit, raw",80,200,proposed
+2709239,"Kiwi fruit, raw",80,200,proposed
+2709212,Raisins,20,50,proposed
+2709197,"Apricot, dried",20,50,proposed
+2709204,"Fig, dried",20,50,proposed
+2705385,"Milk, whole",150,300,owner
+2705386,"Milk, reduced fat (2%)",150,300,owner
+2705387,"Milk, low fat (1%)",150,300,owner
+2705388,"Milk, fat free (skim)",150,300,owner
+2705393,Buttermilk,150,300,owner
+2707587,Tahini,10,30,owner
+2707402,"Hummus, plain",30,80,proposed
+2710186,Olive oil,5,15,proposed
+2710183,Corn oil,5,15,proposed
+2710192,Sunflower oil,5,15,proposed
+2705448,Tzatziki dip,30,100,proposed
+2707516,"Peanuts, roasted, unsalted",10,30,proposed
+2707489,"Almonds, unsalted",10,30,proposed
+2707531,"Walnuts, excluding honey roasted",10,30,proposed
+2707530,"Pistachio nuts, unsalted",10,30,proposed
+2707582,"Sunflower seeds, plain, unsalted",10,30,proposed
+2707508,"Mixed nuts, with peanuts, unsalted",10,30,proposed
+2705749,"Cottage cheese, farmer's",30,100,owner
+2705748,"Cheese, cottage, creamed, large or small curd",30,100,owner
+2705909,"Veal, chop",80,180,proposed
+2705907,"Lamb, ground",80,180,proposed
+2706287,"Fish, salmon, grilled",100,220,proposed
+2706361,"Shrimp, baked or broiled",80,200,proposed
+2707426,"Lentils, from canned",100,250,proposed
+2707418,"Chickpeas, from canned, no added fat",100,250,proposed
+2707355,"White beans, from dried, no added fat",100,250,proposed
+2707710,"Bread, whole wheat, toasted",50,150,owner
+2708410,"Rice, brown, cooked, fat added, made with oil",100,250,owner
+2709773,"Cabbage, green, raw",50,150,proposed
+2709775,"Cabbage, red, raw",50,150,proposed
+2709959,"Green peas, fresh, cooked, no added fat",80,200,proposed
+2709615,"Spinach, fresh, cooked, no added fat",80,200,proposed
+2709231,"Cherries, raw",80,200,proposed
+2709241,"Honeydew melon, raw",150,300,proposed

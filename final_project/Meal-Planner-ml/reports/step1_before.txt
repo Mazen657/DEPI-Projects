@@ -1,0 +1,15 @@
+== female 60kg maintain: kcal 1799.0/1803.3, protein 96.4/96.0, within10=True
+  breakfast: Yogurt, Greek, nonfat milk, fruit 95g; Cereal, O's, multigrain 25g; Grapes, raw 65g; Milk, fat free (skim) 190g; Peanut butter, lower sodium and lower sugar 25g
+  lunch: Clams, baked or broiled 105g; Noodles, whole grain, cooked 235g; Green beans, canned, cooked with butter or margarine 75g; Safflower oil 10g
+  dinner: Chicken breast, stewed, skin not eaten 85g; Rice noodles, cooked 200g; Sweet potato, boiled, fat added 100g; Peanut oil 10g
+  snacks: Yogurt, Greek, with oats 80g; Strawberries, raw 40g; Peanuts, boiled 15g
+== male 80kg maintain: kcal 2760.2/2739.6, protein 125.2/126.7, within10=True
+  breakfast: Yogurt, Greek, whole milk, fruit 160g; Oatmeal, instant, fruit flavored, no added fat 195g; Cantaloupe, raw 75g; Kefir 250g; Pistachio nuts, unsalted 25g
+  lunch: Dal 400g; Rice, white, cooked, no added fat 105g; Classic mixed vegetables, frozen, cooked with oil 195g; Cottonseed oil 10g
+  dinner: Fish, snapper 130g; Rice, white, cooked with fat, Puerto Rican style 255g; Carrots, fresh, cooked with oil 95g
+  snacks: Cheese, cottage, low fat 85g; Apple, raw 200g; Mixed seeds 15g
+== female 85kg lose: kcal 1460.4/1459.4, protein 121.3/122.5, within10=True
+  breakfast: Cheese, cottage, lowfat, low sodium 135g; Bread, white with whole wheat swirl 20g; Cantaloupe, raw 65g; Milk, fat free (skim) 200g; Pistachio nuts, salted 20g
+  lunch: Chicken leg, drumstick and thigh, baked or broiled, skin not eaten 150g; Potato, boiled, from fresh,  peel eaten, no added fat 200g; Yellow string beans, cooked 70g; Flaxseed oil 5g
+  dinner: Chicken leg, drumstick and thigh, stewed, skin not eaten 130g; Rice, white, cooked, made with butter 130g; Broccoli, fresh, cooked with butter or margarine 60g
+  snacks: Cheese, cottage, lowfat, lactose reduced 95g; Strawberries, raw 105g; Almonds, salted 5g

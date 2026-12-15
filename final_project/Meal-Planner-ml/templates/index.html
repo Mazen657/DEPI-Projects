@@ -1,0 +1,28 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>NutriFit</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head><body><main>
+<h1>NutriFit — خطة أكل اليوم</h1>
+<form method="post" class="card grid">
+ <label>النوع<select name="sex">{% for k,v in {'female':'أنثى','male':'ذكر'}.items() %}<option value="{{k}}" {{'selected' if p.sex==k}}>{{v}}</option>{% endfor %}</select></label>
+ {% for k,v in [('weight','الوزن (كجم)'),('height','الطول (سم)'),('age','العمر')] %}<label>{{v}}<input name="{{k}}" type="number" step="any" required value="{{p[k]}}"></label>{% endfor %}
+ <label>النشاط<select name="activity">{% for k,v in activity.items() %}<option value="{{k}}" {{'selected' if p.activity==k}}>{{v}}</option>{% endfor %}</select></label>
+ <label>الهدف<select name="goal">{% for k,v in goals.items() %}<option value="{{k}}" {{'selected' if p.goal==k}}>{{v}}</option>{% endfor %}</select></label>
+ <fieldset>استبعاد: {% for k,v in exclusions.items() %}<label class="check"><input type="checkbox" name="ex" value="{{k}}" {{'checked' if k in p.ex}}> {{v[0]}}</label>{% endfor %}
+ <label class="check"><input type="checkbox" name="extra" value="1" {{'checked' if p.extra}}> سناك إضافي عند الحاجة</label></fieldset>
+ <button name="action" value="new">اعمل الخطة</button></form>
+{% if error %}<p class="error" role="alert">{{error}}</p>{% endif %}
+{% if not plan %}{% if not error %}<p class="card">لا توجد خطة بعد. اكتب بياناتك واضغط «اعمل الخطة».</p>{% endif %}{% else %}
+<form method="post">
+ {% for k in ['sex','weight','height','age','activity','goal','extra'] %}<input type="hidden" name="{{k}}" value="{{p[k]}}">{% endfor %}
+ {% for x in p.ex %}<input type="hidden" name="ex" value="{{x}}">{% endfor %}
+ <input type="hidden" name="state" value="{{state}}"><input type="hidden" name="excluded" value="{{excluded}}">
+ <section class="card grid">{% for s in plan.summary %}<div><b>{{s.name}}</b><br>{{s.planned}} من {{s.target}} (الفرق {{ '%+d' % s.gap }})
+  <div class="bar"><i class="{{s.colour}}" style="width:{{s.pct}}%"></i></div></div>{% endfor %}</section>
+ <div class="meals">{% for c in plan.cards %}<section class="card"><h2>{{c.title}}</h2>
+  <p>{{c.kcal}} من {{c.target}} سعر · بروتين {{c.protein}} جم</p><div class="bar"><i class="{{c.colour}}" style="width:{{c.pct}}%"></i></div>
+  {% for f in c.foods %}<div class="food"><b>{{f.name}}</b><br>{{f.amount}} · {{f.kcal}} سعر · بروتين {{f.protein}} جم
+   {% if f.note %}<small>{{f.note}}</small>{% endif %}<br>
+   <button name="action" value="swap:{{c.key}}:{{loop.index0}}">بدّل</button>
+   <button name="action" value="not:{{c.key}}:{{loop.index0}}">مش عايز ده</button></div>{% endfor %}</section>{% endfor %}</div>
+ <button name="action" value="pdf">حفظ الخطة PDF</button></form>{% endif %}
+<p class="note">{{disclaimer}}</p></main></body></html>
