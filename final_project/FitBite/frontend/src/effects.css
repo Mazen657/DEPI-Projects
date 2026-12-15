@@ -1,0 +1,65 @@
+/* ===== extra motion & interaction (see Interactive.tsx / BackgroundLogo.tsx) ===== */
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+@keyframes sweep{to{transform:translateX(100%)}}
+@keyframes orb{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(249,115,22,.35)}50%{transform:scale(1.07);box-shadow:0 0 0 16px rgba(249,115,22,0)}}
+@keyframes fabring{0%{box-shadow:0 6px 18px rgba(20,69,31,.25),0 0 0 0 rgba(31,107,44,.45)}70%,100%{box-shadow:0 6px 18px rgba(20,69,31,.25),0 0 0 16px rgba(31,107,44,0)}}
+@keyframes ripple{from{transform:scale(0);opacity:.28}to{transform:scale(1);opacity:0}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+
+/* scroll progress bar */
+.scroll-bar{position:fixed;top:0;inset-inline:0;height:3px;transform-origin:0 50%;background:linear-gradient(90deg,var(--orange),var(--ember));z-index:50;pointer-events:none}
+[dir="rtl"] .scroll-bar{transform-origin:100% 50%}
+
+/* sub-pages: sections rise in one after another */
+.pf-card,.dp-meal,.dc-meal,.pg-sum,.lc,.dp-head,.dp-total,.dp-notes,.dp-sample,.dp-tabs,.pg-tabs{animation:rise .55s ease-out backwards}
+.pf-card:nth-child(2),.dp-meal:nth-child(2),.dc-meal:nth-child(2){animation-delay:0.07s}
+.pf-card:nth-child(3),.dp-meal:nth-child(3),.dc-meal:nth-child(3){animation-delay:0.14s}
+.pf-card:nth-child(4),.dp-meal:nth-child(4),.dc-meal:nth-child(4){animation-delay:0.21s}
+.pf-card:nth-child(5),.dp-meal:nth-child(5),.dc-meal:nth-child(5){animation-delay:0.28s}
+.pf-card:nth-child(6),.dp-meal:nth-child(6),.dc-meal:nth-child(6){animation-delay:0.35s}
+.pf-card:nth-child(7),.dp-meal:nth-child(7),.dc-meal:nth-child(7){animation-delay:0.42s}
+.ai-u,.ai-a{animation:rise .35s ease-out backwards}
+
+/* buttons: lift on hover, press on click, ripple */
+.btns button,.primary,.add,.navbtn,.logout,.dp-btn,.pf-primary,.results button{transition:transform .15s ease,box-shadow .2s ease,background-color .2s ease,color .2s ease}
+.btns button:not(:disabled):hover,.primary:not(:disabled):hover,.add:hover,.navbtn:hover,.dp-btn:not(:disabled):hover,.pf-primary:not(:disabled):hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(20,69,31,.18)}
+.btns button:not(:disabled):active,.primary:not(:disabled):active,.add:active,.navbtn:active,.dp-btn:not(:disabled):active,.logout:active{transform:scale(.95)}
+.logout:hover{background:var(--forest);color:#fff}
+.results button:hover{background:#e3f0e5;transform:translateX(3px)}
+[dir="rtl"] .results button:hover{transform:translateX(-3px)}
+.ripple{position:absolute;border-radius:50%;background:currentColor;pointer-events:none;animation:ripple .6s ease-out forwards}
+
+/* main call-to-action: light sweep on hover */
+.go{position:relative;overflow:hidden}
+.go::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.38) 50%,transparent 70%);transform:translateX(-120%);pointer-events:none}
+.go:hover:not(:disabled)::after{transform:translateX(120%);transition:transform .7s ease}
+
+/* progress bars: moving shine */
+.track i,.mbar i{position:relative;overflow:hidden}
+.track i::after,.mbar i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);transform:translateX(-100%);animation:sweep 2.6s ease-in-out infinite}
+
+/* cards: glow that follows the cursor (position set from Home.tsx) */
+.card2{position:relative}
+.card2::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(249,115,22,.11),transparent 65%)}
+.card2:hover::before{opacity:1}
+
+/* list rows & avatar */
+.item{transition:background-color .2s;border-radius:10px}
+.item:hover{background:rgba(31,107,44,.06)}
+.avatar-btn{transition:transform .25s}
+.avatar-btn:hover{transform:scale(1.08) rotate(-4deg)}
+.mini-logo{transition:transform .3s}
+.mini-logo:hover{animation:wiggle .5s ease-in-out}
+
+/* AI assistant */
+.ai-hero-orb{animation:orb 3.6s ease-in-out infinite}
+.ai-fab{animation:pop .4s ease-out backwards,fabring 3s ease-out 1s infinite}
+.ai-fab:hover{transform:translateY(-3px)}
+.ai-hero-chips button{transition:transform .15s,background-color .2s}
+.ai-hero-chips button:not(:disabled):hover{transform:translateY(-2px)}
+
+/* respect "reduce motion" */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition-duration:.01ms !important}
+}
