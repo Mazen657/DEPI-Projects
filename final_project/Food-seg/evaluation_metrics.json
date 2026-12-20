@@ -1,0 +1,25 @@
+{
+  "dataset": "Motmaen AI - food photos",
+  "num_classes": 9,
+  "class_names": [
+    "Fattah",
+    "Fool",
+    "Hawawshy",
+    "Koshari",
+    "Kunafa",
+    "Mahshy El Kosa",
+    "Ptata",
+    "Taameya",
+    "Umm Ali"
+  ],
+  "train_images": 765,
+  "valid_images": 160,
+  "test_images": 135,
+  "test_accuracy": 0.8888888888888888,
+  "test_macro_f1": 0.889045165874177,
+  "image_size": [
+    224,
+    224
+  ],
+  "architecture": "MobileNetV2 transfer learning"
+}
