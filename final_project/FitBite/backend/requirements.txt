@@ -1,0 +1,21 @@
+fastapi
+uvicorn[standard]
+psycopg2-binary
+bcrypt
+PyJWT
+python-dotenv
+pydantic[email]
+python-multipart
+Pillow
+
+# RAG assistant (FitBite_RAG_system)
+chromadb
+sentence-transformers
+sqlalchemy
+groq
+rank_bm25
+numpy<2.2
+
+# Meal photo model
+tensorflow==2.20.0
+keras==3.15.1

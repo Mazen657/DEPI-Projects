@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+psycopg2-binary
+bcrypt
+PyJWT
+python-dotenv
+pydantic[email]
+python-multipart
+Pillow
+
+# RAG assistant (FitBite_RAG_system)
+chromadb
+sentence-transformers
+sqlalchemy
+groq
+rank_bm25
+numpy

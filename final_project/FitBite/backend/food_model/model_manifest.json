@@ -1,0 +1,38 @@
+{
+  "model_name": "NutriFit AI Motmaen Egyptian Food Classifier",
+  "model_version": "1.0.0",
+  "created_at_utc": "2026-12-19T23:06:52.456438+00:00",
+  "dataset": "Motmaen AI food photos",
+  "architecture": "MobileNetV2 transfer learning",
+  "framework": "TensorFlow/Keras",
+  "model_file": "nutrifit_motmaen_classifier.keras",
+  "class_names_file": "class_names.json",
+  "dish_metadata_file": "dish_metadata.json",
+  "input": {
+    "shape": [
+      224,
+      224,
+      3
+    ],
+    "color": "RGB",
+    "dtype": "float32",
+    "range": [
+      0,
+      255
+    ],
+    "preprocessing": "MobileNetV2 preprocess_input is embedded in the Keras model"
+  },
+  "output": {
+    "type": "softmax probabilities",
+    "class_order_file": "class_names.json"
+  },
+  "nutrition_policy": "Nutrition fields are null until a verified recipe and portion-size calculation is connected.",
+  "ingredient_policy": "Ingredient list is curated dish metadata, not pixel-level ingredient detection.",
+  "keras_version_saved": "3.15.1",
+  "recommended_runtime": {
+    "python": "3.11",
+    "tensorflow": "2.20.0",
+    "keras": "3.15.1"
+  },
+  "checkpoint_sha256": "1bee68e828b0bb7b18a82dd967160c54d58e2698a5c869c8b72e7e32a761256a"
+}

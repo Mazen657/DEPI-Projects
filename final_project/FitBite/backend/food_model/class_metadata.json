@@ -1,0 +1,101 @@
+{
+  "Fattah": {
+    "name_en": "Fattah",
+    "name_ar": "فتة مصرية",
+    "country_association": "Egypt",
+    "cuisine": "Egyptian",
+    "origin_note": "Egyptian-style fattah; related bread-and-rice dishes also exist in the wider region.",
+    "ingredients": ["rice", "toasted baladi bread", "beef or lamb", "garlic", "vinegar", "tomato sauce", "meat broth"],
+    "optional_ingredients": ["ghee", "spices"],
+    "potential_allergens": ["gluten"],
+    "metadata_source_type": "curated_typical_recipe_reference"
+  },
+  "Fool": {
+    "name_en": "Fool Medames",
+    "name_ar": "فول مدمس",
+    "country_association": "Egypt",
+    "cuisine": "Egyptian",
+    "origin_note": "A staple Egyptian fava-bean dish with variations across the Middle East and North Africa.",
+    "ingredients": ["fava beans", "garlic", "lemon juice", "cumin", "vegetable oil or olive oil"],
+    "optional_ingredients": ["tomato", "parsley", "chili", "tahini", "boiled egg"],
+    "potential_allergens": ["sesame (if tahini is added)", "egg (if served with egg)"],
+    "metadata_source_type": "curated_typical_recipe_reference"
+  },
+  "Hawawshy": {
+    "name_en": "Hawawshi",
+    "name_ar": "حواوشي",
+    "country_association": "Egypt",
+    "cuisine": "Egyptian",
+    "origin_note": "Egyptian spiced minced-meat filling baked inside baladi bread.",
+    "ingredients": ["baladi bread", "minced beef", "onion", "green pepper", "garlic", "cumin", "black pepper", "coriander"],
+    "optional_ingredients": ["chili", "mixed spices"],
+    "potential_allergens": ["gluten"],
+    "metadata_source_type": "curated_typical_recipe_reference"
+  },
+  "Koshari": {
+    "name_en": "Koshari",
+    "name_ar": "كشري",
+    "country_association": "Egypt",
+    "cuisine": "Egyptian",
+    "origin_note": "A well-known Egyptian rice, lentil, and pasta dish; recipes and toppings vary.",
+    "ingredients": ["rice", "brown lentils", "pasta", "chickpeas", "tomato sauce", "fried onions", "garlic", "vinegar"],
+    "optional_ingredients": ["chili sauce", "extra crispy onions"],
+    "potential_allergens": ["gluten"],
+    "metadata_source_type": "curated_typical_recipe_reference"
+  },
+  "Kunafa": {
+    "name_en": "Kunafa",
+    "name_ar": "كنافة",
+    "country_association": "Egypt",
+    "cuisine": "Egyptian / Middle Eastern",
+    "origin_note": "A regional dessert with multiple national styles; this label represents the Egyptian-style class.",
+    "ingredients": ["kunafa pastry", "ghee or butter", "sugar syrup"],
+    "optional_ingredients": ["cream", "nuts", "cheese", "custard"],
+    "potential_allergens": ["gluten", "milk", "tree nuts depending on filling"],
+    "metadata_source_type": "curated_typical_recipe_reference"
+  },
+  "Mahshy El Kosa": {
+    "name_en": "Mahshi El Kosa",
+    "name_ar": "محشي كوسة",
+    "country_association": "Egypt",
+    "cuisine": "Egyptian",
+    "origin_note": "Egyptian-style stuffed zucchini; related stuffed-vegetable dishes are common across the region.",
+    "ingredients": ["zucchini", "rice", "tomato", "onion", "parsley", "dill", "coriander", "mint", "spices", "broth"],
+    "optional_ingredients": ["minced meat", "tomato paste"],
+    "potential_allergens": [],
+    "metadata_source_type": "curated_typical_recipe_reference"
+  },
+  "Ptata": {
+    "name_en": "Baked Sweet Potato",
+    "name_ar": "بطاطا حلوة مشوية",
+    "country_association": "Egypt",
+    "cuisine": "Egyptian home-style food",
+    "origin_note": "The training class is exported with the label 'Ptata'; this display mapping follows the existing deployment metadata for baked sweet potato and should be verified against the original class images.",
+    "ingredients": ["sweet potato"],
+    "optional_ingredients": ["cinnamon", "honey"],
+    "potential_allergens": [],
+    "metadata_source_type": "curated_typical_recipe_reference_with_label_mapping_note"
+  },
+  "Taameya": {
+    "name_en": "Egyptian Taameya",
+    "name_ar": "طعمية مصرية",
+    "country_association": "Egypt",
+    "cuisine": "Egyptian",
+    "origin_note": "Egyptian falafel commonly prepared with dried fava beans and fresh herbs.",
+    "ingredients": ["dried fava beans", "parsley", "cilantro", "dill", "onion", "garlic", "cumin", "coriander"],
+    "optional_ingredients": ["sesame", "baking soda"],
+    "potential_allergens": ["sesame (if used)"],
+    "metadata_source_type": "curated_typical_recipe_reference"
+  },
+  "Umm Ali": {
+    "name_en": "Umm Ali",
+    "name_ar": "أم علي",
+    "country_association": "Egypt",
+    "cuisine": "Egyptian",
+    "origin_note": "A popular Egyptian baked bread-or-pastry pudding; recipes vary by pastry, milk, cream, and toppings.",
+    "ingredients": ["puff pastry or toasted bread", "milk", "cream", "sugar"],
+    "optional_ingredients": ["raisins", "coconut", "pistachios", "almonds"],
+    "potential_allergens": ["gluten", "milk", "tree nuts depending on toppings"],
+    "metadata_source_type": "curated_typical_recipe_reference"
+  }
+}

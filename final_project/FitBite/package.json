@@ -1,0 +1,16 @@
+{
+  "name": "fitbite",
+  "private": true,
+  "scripts": {
+    "setup": "npm install && npm --prefix frontend install && python -m pip install -r backend/requirements.txt -r ml-service/requirements.txt",
+    "dev": "concurrently -n api,ml,web -c green,magenta,yellow \"npm run api\" \"npm run ml\" \"npm run web\"",
+    "api": "cd backend && python -m uvicorn main:app --reload",
+    "web": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "cd backend && python -m uvicorn main:app",
+    "ml": "cd ml-service && python -m uvicorn src.api.app:create_app --factory --port 8001"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

@@ -1,0 +1,732 @@
+{
+ "version": 1,
+ "recipes": [
+  {
+   "slug": "moussaka-baked",
+   "name_ar": "مسقعة بالفرن",
+   "name_en": "Baked moussaka",
+   "description_ar": "باذنجان مشوي في الفرن بدل القلي مع صلصة طماطم وفلفل وثوم، أخف بكتير من المسقعة المقلية.",
+   "meal_types": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "serving_label_ar": "طبق متوسط",
+   "total_yield_g": 950,
+   "prep_minutes": 20,
+   "cook_minutes": 50,
+   "tags": [
+    "vegan",
+    "vegetarian"
+   ],
+   "serve_with_ar": "نصف رغيف عيش بلدي وسلطة خضراء",
+   "review_notes_ar": "راجع الوزن النهائي بعد الطبخ (الباذنجان بيفقد ماء) وكمية الزيت.",
+   "ingredients": [
+    {
+     "food": "Eggplant, raw",
+     "grams": 600,
+     "note_ar": "شرائح سمك 1 سم"
+    },
+    {
+     "food": "Onion, raw",
+     "grams": 100,
+     "note_ar": "مفروم"
+    },
+    {
+     "food": "Garlic, raw",
+     "grams": 15,
+     "note_ar": "مفروم"
+    },
+    {
+     "food": "Green bell pepper, raw",
+     "grams": 100,
+     "note_ar": "مقطع مكعبات صغيرة"
+    },
+    {
+     "food": "Tomato",
+     "grams": 400,
+     "note_ar": "مقطع صغير"
+    },
+    {
+     "food": "Tomato paste",
+     "grams": 30,
+     "note_ar": "مذاب في نصف كوب ماء"
+    },
+    {
+     "food": "Olive oil",
+     "grams": 30,
+     "note_ar": ""
+    },
+    {
+     "seasoning_ar": "ملح وفلفل أسود وكمون وملعقة خل"
+    }
+   ],
+   "steps_ar": [
+    "سخّن الفرن على 220 درجة. قطّع الباذنجان شرائح سمك 1 سم، رشّ عليه ملح قليل واتركه 10 دقائق، ثم نشّفه بمنديل.",
+    "افرد الشرائح في صينيتين، وادهنها بنصف زيت الزيتون بالفرشاة، وادخلها الفرن 20 إلى 25 دقيقة مع قلبها مرة واحدة لحد ما تاخد لون ذهبي.",
+    "في حلة، سخّن باقي الزيت وقلّب البصل لحد ما يدبل، ثم أضف الثوم والفلفل الأخضر وقلّب دقيقتين.",
+    "أضف الطماطم ومعجون الطماطم المذاب، والملح والفلفل الأسود والكمون، واتركها على نار هادية 15 دقيقة لحد ما الصلصة تتماسك، ثم أضف الخل.",
+    "رتّب الباذنجان في طبق فرن، وصبّ الصلصة فوقه، وادخله الفرن 15 دقيقة.",
+    "قدّمها ساخنة أو باردة."
+   ]
+  },
+  {
+   "slug": "koshari-home",
+   "name_ar": "كشري بيتي",
+   "name_en": "Home-style koshari",
+   "description_ar": "كشري كامل بالرز والمكرونة والعدس والحمص وصلصة الطماطم والبصل المحمر والدقة.",
+   "meal_types": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "serving_label_ar": "طبق متوسط",
+   "total_yield_g": 1250,
+   "prep_minutes": 25,
+   "cook_minutes": 30,
+   "tags": [
+    "vegan",
+    "vegetarian"
+   ],
+   "serve_with_ar": "",
+   "review_notes_ar": "الكميات المكتوبة للرز والمكرونة والعدس والحمص بعد السلق. قارن النتيجة بصف Koshari الموجود في foods.",
+   "ingredients": [
+    {
+     "food": "White rice, cooked",
+     "grams": 300,
+     "note_ar": ""
+    },
+    {
+     "food": "Pasta, cooked",
+     "grams": 300,
+     "note_ar": "مكرونة صغيرة"
+    },
+    {
+     "food": "Lentils, cooked",
+     "grams": 200,
+     "note_ar": ""
+    },
+    {
+     "food": "Chickpeas, cooked",
+     "grams": 100,
+     "note_ar": ""
+    },
+    {
+     "food": "Onion, raw",
+     "grams": 150,
+     "note_ar": "شرائح رفيعة جدًا"
+    },
+    {
+     "food": "Vegetable oil",
+     "grams": 40,
+     "note_ar": ""
+    },
+    {
+     "food": "Tomato",
+     "grams": 300,
+     "note_ar": "مبشورة"
+    },
+    {
+     "food": "Tomato paste",
+     "grams": 40,
+     "note_ar": ""
+    },
+    {
+     "food": "Garlic, raw",
+     "grams": 15,
+     "note_ar": "مفروم"
+    },
+    {
+     "seasoning_ar": "ملح وفلفل وكمون وخل وشطة"
+    }
+   ],
+   "steps_ar": [
+    "حمّر البصل المقطع شرائح رفيعة في 30 جرام من الزيت على نار متوسطة مع التقليب لحد ما يبقى ذهبي مقرمش، ثم صفّيه على منديل ورق.",
+    "للصلصة: سخّن باقي الزيت، وقلّب نصف الثوم نص دقيقة، ثم أضف الطماطم المبشورة ومعجون الطماطم ونصف كوب ماء والملح والفلفل والكمون، واتركها 15 دقيقة لحد ما تتسبك.",
+    "للدقة: اخلط الثوم المتبقي مع ربع كوب خل وملح وكمون ورشة شطة.",
+    "رتّب في الطبق: الرز ثم المكرونة ثم العدس والحمص، وصبّ الصلصة فوقهم، وزيّن بالبصل المحمر وقدّمه مع الدقة."
+   ]
+  },
+  {
+   "slug": "molokhia-chicken",
+   "name_ar": "ملوخية بالفراخ",
+   "name_en": "Molokhia with chicken",
+   "description_ar": "ملوخية خضراء بشوربة الفراخ والتقلية بالثوم والكزبرة.",
+   "meal_types": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "serving_label_ar": "طبق شوربة متوسط",
+   "total_yield_g": 1100,
+   "prep_minutes": 15,
+   "cook_minutes": 35,
+   "tags": [
+    "high_protein",
+    "dairy_free"
+   ],
+   "serve_with_ar": "طبق رز أبيض (حوالي 150 جرام مسلوق للفرد)",
+   "review_notes_ar": "راجع وزن الشوربة النهائي وهل الملوخية طازجة أم مجمدة.",
+   "ingredients": [
+    {
+     "food": "Chicken breast, raw",
+     "grams": 400,
+     "note_ar": "من غير جلد"
+    },
+    {
+     "food": "Molokhia (jute leaves), raw",
+     "grams": 400,
+     "note_ar": "مفرومة ناعم"
+    },
+    {
+     "food": "Garlic, raw",
+     "grams": 30,
+     "note_ar": "مهروس"
+    },
+    {
+     "food": "Vegetable oil",
+     "grams": 20,
+     "note_ar": ""
+    },
+    {
+     "seasoning_ar": "ملح وورق لورا وكزبرة ناشفة وعصير ليمون"
+    }
+   ],
+   "steps_ar": [
+    "اسلق صدور الفراخ في لتر ونصف ماء مع الملح وورق اللورا لحد ما تستوي (حوالي 20 دقيقة)، ثم اطلعها وفتّتها.",
+    "صفّي الشوربة وسيبها على النار لحد ما تغلي، ثم أضف الملوخية وقلّب من غير تغطية محكمة، واتركها 5 دقائق.",
+    "في ماعون صغير، سخّن الزيت وحمّر الثوم المهروس مع الكزبرة الناشفة لحد ما ياخد لون ذهبي.",
+    "صبّ التقلية في الملوخية وهي على النار وغطّيها فورًا، وأطفئ النار بعد دقيقة.",
+    "قدّمها مع الفراخ المفتتة والرز، وعصرة ليمون لو تحب."
+   ]
+  },
+  {
+   "slug": "okra-beef-stew",
+   "name_ar": "بامية باللحمة",
+   "name_en": "Okra and beef stew",
+   "description_ar": "بامية بصلصة الطماطم والثوم مع مكعبات لحمة.",
+   "meal_types": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "serving_label_ar": "طبق متوسط",
+   "total_yield_g": 1000,
+   "prep_minutes": 20,
+   "cook_minutes": 90,
+   "tags": [
+    "high_protein",
+    "dairy_free"
+   ],
+   "serve_with_ar": "طبق رز أبيض",
+   "review_notes_ar": "راجع زمن استواء اللحمة والوزن النهائي.",
+   "ingredients": [
+    {
+     "food": "Beef, raw, lean (cubed)",
+     "grams": 300,
+     "note_ar": "مكعبات"
+    },
+    {
+     "food": "Okra, raw",
+     "grams": 500,
+     "note_ar": "منظفة"
+    },
+    {
+     "food": "Onion, raw",
+     "grams": 100,
+     "note_ar": "مفروم"
+    },
+    {
+     "food": "Garlic, raw",
+     "grams": 20,
+     "note_ar": "مهروس"
+    },
+    {
+     "food": "Tomato",
+     "grams": 300,
+     "note_ar": "مبشورة"
+    },
+    {
+     "food": "Tomato paste",
+     "grams": 30,
+     "note_ar": ""
+    },
+    {
+     "food": "Vegetable oil",
+     "grams": 20,
+     "note_ar": ""
+    },
+    {
+     "seasoning_ar": "ملح وفلفل أسود وكزبرة ناشفة"
+    }
+   ],
+   "steps_ar": [
+    "سخّن الزيت في حلة وحمّر البصل، ثم أضف اللحمة وقلّبها لحد ما يتغير لونها من كل الجوانب.",
+    "أضف ماء يغطي اللحمة بالكاد مع الملح والفلفل، وغطّي واتركها على نار هادية ساعة إلى ساعة ونص لحد ما تستوي (أو 30 دقيقة في حلة الضغط).",
+    "نظّف البامية وقلّبها في طاسة غير لاصقة على نار متوسطة 5 دقائق من غير زيت.",
+    "اخلط الطماطم المبشورة مع معجون الطماطم والثوم المهروس والكزبرة، وأضفهم على اللحمة مع البامية.",
+    "اتركها على نار هادية 20 إلى 25 دقيقة لحد ما البامية تستوي والصلصة تتسبك، وقدّمها مع الرز."
+   ]
+  },
+  {
+   "slug": "yogurt-grilled-chicken",
+   "name_ar": "فراخ مشوية بالزبادي",
+   "name_en": "Yogurt-marinated grilled chicken",
+   "description_ar": "صدور فراخ متتبلة بالزبادي والثوم والليمون، بروتين عالي ودهون قليلة.",
+   "meal_types": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "serving_label_ar": "صدر متوسط (حوالي 120 جرام)",
+   "total_yield_g": 480,
+   "prep_minutes": 15,
+   "cook_minutes": 30,
+   "tags": [
+    "high_protein",
+    "low_carb"
+   ],
+   "serve_with_ar": "سلطة خضراء ورز أو عيش بلدي",
+   "review_notes_ar": "راجع الوزن بعد الشوي (الفراخ بتفقد حوالي ربع وزنها) ووقت التتبيل.",
+   "ingredients": [
+    {
+     "food": "Chicken breast, raw",
+     "grams": 600,
+     "note_ar": "من غير جلد"
+    },
+    {
+     "food": "Yogurt, plain",
+     "grams": 150,
+     "note_ar": ""
+    },
+    {
+     "food": "Garlic, raw",
+     "grams": 15,
+     "note_ar": "مهروس"
+    },
+    {
+     "food": "Olive oil",
+     "grams": 20,
+     "note_ar": ""
+    },
+    {
+     "seasoning_ar": "عصير ليمونة وملح وفلفل وبابريكا وكمون"
+    }
+   ],
+   "steps_ar": [
+    "اخلط الزبادي مع الثوم وعصير الليمون والزيت والتوابل.",
+    "قطّع الصدور شرائح سميكة، وقلّبها في التتبيلة، وسيبها في التلاجة ساعتين على الأقل (والأفضل طول الليل).",
+    "سخّن الفرن على 220 درجة، وافرد الفراخ في صينية، وادخلها 25 إلى 30 دقيقة مع قلبها مرة، لحد ما تاخد لون ذهبي ودرجة حرارتها من جوه تبقى 74 درجة مئوية.",
+    "سيبها 5 دقائق قبل التقطيع والتقديم."
+   ]
+  },
+  {
+   "slug": "veggie-omelet",
+   "name_ar": "عجة بالخضار",
+   "name_en": "Vegetable omelet",
+   "description_ar": "عجة سريعة بالبيض والبصل والطماطم والبقدونس.",
+   "meal_types": [
+    "breakfast",
+    "dinner"
+   ],
+   "servings": 2,
+   "serving_label_ar": "نصف العجة",
+   "total_yield_g": 330,
+   "prep_minutes": 10,
+   "cook_minutes": 10,
+   "tags": [
+    "vegetarian",
+    "high_protein"
+   ],
+   "serve_with_ar": "عيش بلدي (نصف رغيف)",
+   "review_notes_ar": "راجع كمية الزيت المستخدمة في الطاسة.",
+   "ingredients": [
+    {
+     "food": "Egg, whole, raw",
+     "grams": 200,
+     "note_ar": "4 بيضات"
+    },
+    {
+     "food": "Onion, raw",
+     "grams": 50,
+     "note_ar": "مفروم ناعم"
+    },
+    {
+     "food": "Tomato",
+     "grams": 100,
+     "note_ar": "مقطع صغير"
+    },
+    {
+     "food": "Parsley, raw",
+     "grams": 10,
+     "note_ar": "مفروم"
+    },
+    {
+     "food": "Vegetable oil",
+     "grams": 10,
+     "note_ar": ""
+    },
+    {
+     "seasoning_ar": "ملح وفلفل أسود"
+    }
+   ],
+   "steps_ar": [
+    "اخفق البيض مع الملح والفلفل، وأضف البقدونس.",
+    "في طاسة غير لاصقة، سخّن الزيت وقلّب البصل دقيقتين، ثم أضف الطماطم وقلّب دقيقة.",
+    "صبّ البيض فوق الخضار، وغطّي الطاسة على نار هادية 4 إلى 5 دقائق لحد ما تستوي، ثم اقلبها لو حبيت دقيقة على الوش التاني.",
+    "قسّمها نصفين وقدّمها."
+   ]
+  },
+  {
+   "slug": "foul-egg-tahini",
+   "name_ar": "فول بالبيض والطحينة",
+   "name_en": "Foul with egg and tahini",
+   "description_ar": "فطار مصري سريع: فول مدمس مع بيضة مسلوقة وطحينة وطماطم.",
+   "meal_types": [
+    "breakfast"
+   ],
+   "servings": 1,
+   "serving_label_ar": "طبق واحد",
+   "total_yield_g": 320,
+   "prep_minutes": 5,
+   "cook_minutes": 5,
+   "tags": [
+    "vegetarian",
+    "high_protein"
+   ],
+   "serve_with_ar": "نصف رغيف عيش بلدي",
+   "review_notes_ar": "طبق فردي جاهز. راجع كمية الطحينة وزيت الزيتون.",
+   "ingredients": [
+    {
+     "food": "Foul medames",
+     "grams": 200,
+     "note_ar": ""
+    },
+    {
+     "food": "Boiled egg",
+     "grams": 50,
+     "note_ar": "بيضة واحدة مقطعة"
+    },
+    {
+     "food": "Tahini",
+     "grams": 10,
+     "note_ar": "مخففة بماء وليمون"
+    },
+    {
+     "food": "Olive oil",
+     "grams": 5,
+     "note_ar": ""
+    },
+    {
+     "food": "Tomato",
+     "grams": 50,
+     "note_ar": "مقطعة"
+    },
+    {
+     "seasoning_ar": "كمون وملح وعصير ليمون"
+    }
+   ],
+   "steps_ar": [
+    "سخّن الفول على نار هادية 3 دقائق مع قليل من الماء.",
+    "اسكبه في طبق وزيّن بالطماطم والبيضة المقطعة.",
+    "خفّف الطحينة بقليل من الماء وعصير الليمون، وصبّها فوق الفول، ثم الزيت والكمون والملح."
+   ]
+  },
+  {
+   "slug": "kofta-potato-tray",
+   "name_ar": "كفتة بالبطاطس في الفرن",
+   "name_en": "Baked kofta with potatoes",
+   "description_ar": "كفتة لحمة مفرومة مع بطاطس وصلصة طماطم في صينية الفرن.",
+   "meal_types": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "serving_label_ar": "طبق متوسط",
+   "total_yield_g": 1200,
+   "prep_minutes": 25,
+   "cook_minutes": 50,
+   "tags": [
+    "high_protein",
+    "dairy_free"
+   ],
+   "serve_with_ar": "سلطة خضراء",
+   "review_notes_ar": "راجع الوزن بعد الشوي وكمية زيت الصلصة.",
+   "ingredients": [
+    {
+     "food": "Beef, ground, raw",
+     "grams": 500,
+     "note_ar": "لحمة مفرومة قليلة الدهن"
+    },
+    {
+     "food": "Onion, raw",
+     "grams": 80,
+     "note_ar": "مبشور"
+    },
+    {
+     "food": "Parsley, raw",
+     "grams": 20,
+     "note_ar": "مفروم ناعم"
+    },
+    {
+     "food": "Potato, raw",
+     "grams": 600,
+     "note_ar": "شرائح سمك 1 سم"
+    },
+    {
+     "food": "Tomato",
+     "grams": 300,
+     "note_ar": "مبشورة"
+    },
+    {
+     "food": "Tomato paste",
+     "grams": 30,
+     "note_ar": ""
+    },
+    {
+     "food": "Vegetable oil",
+     "grams": 20,
+     "note_ar": ""
+    },
+    {
+     "seasoning_ar": "ملح وفلفل أسود وكمون وبهارات كفتة"
+    }
+   ],
+   "steps_ar": [
+    "اخلط اللحمة المفرومة مع البصل المبشور والبقدونس والتوابل، وشكّلها أصابع كفتة.",
+    "للصلصة: اخلط الطماطم المبشورة مع معجون الطماطم والزيت وكوب ماء والملح والفلفل.",
+    "افرد شرائح البطاطس في صينية فرن، ورتّب الكفتة فوقها، وصبّ الصلصة.",
+    "غطّي الصينية بورق ألومنيوم وادخلها فرن 220 درجة 30 دقيقة، ثم اكشفها وكمّل 15 دقيقة لحد ما يحمر الوش.",
+    "قدّمها ساخنة."
+   ]
+  },
+  {
+   "slug": "lentil-soup",
+   "name_ar": "شوربة عدس",
+   "name_en": "Lentil soup",
+   "description_ar": "شوربة عدس أصفر بالجزر والبصل والكمون وعصرة ليمون.",
+   "meal_types": [
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "servings": 4,
+   "serving_label_ar": "طبق شوربة",
+   "total_yield_g": 1400,
+   "prep_minutes": 10,
+   "cook_minutes": 35,
+   "tags": [
+    "vegan",
+    "vegetarian"
+   ],
+   "serve_with_ar": "عيش توست محمص أو نصف رغيف بلدي",
+   "review_notes_ar": "راجع الوزن النهائي (حسب كمية الماء) وزمن الطبخ.",
+   "ingredients": [
+    {
+     "food": "Lentils, raw",
+     "grams": 200,
+     "note_ar": "مغسول"
+    },
+    {
+     "food": "Onion, raw",
+     "grams": 100,
+     "note_ar": "مفروم"
+    },
+    {
+     "food": "Carrot, raw",
+     "grams": 100,
+     "note_ar": "مقطع مكعبات"
+    },
+    {
+     "food": "Garlic, raw",
+     "grams": 10,
+     "note_ar": "مفروم"
+    },
+    {
+     "food": "Vegetable oil",
+     "grams": 15,
+     "note_ar": ""
+    },
+    {
+     "seasoning_ar": "ملح وكمون وعصير ليمون ولتر ونصف ماء"
+    }
+   ],
+   "steps_ar": [
+    "اغسل العدس جيدًا.",
+    "في حلة، سخّن الزيت وقلّب البصل والجزر والثوم 5 دقائق.",
+    "أضف العدس ولتر ونصف ماء والملح والكمون، واتركها على نار متوسطة 30 دقيقة لحد ما العدس يتفكك.",
+    "اضربها بالمخلاط لو تحب قوام ناعم، وقدّمها مع عصرة ليمون."
+   ]
+  },
+  {
+   "slug": "tuna-egg-salad",
+   "name_ar": "سلطة تونة بالبيض",
+   "name_en": "Tuna and egg salad",
+   "description_ar": "سلطة خفيفة وغنية بالبروتين: تونة وبيض وخيار وطماطم.",
+   "meal_types": [
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "servings": 2,
+   "serving_label_ar": "طبق سلطة كبير",
+   "total_yield_g": 560,
+   "prep_minutes": 10,
+   "cook_minutes": 0,
+   "tags": [
+    "high_protein",
+    "low_carb",
+    "dairy_free"
+   ],
+   "serve_with_ar": "نصف رغيف عيش بلدي",
+   "review_notes_ar": "راجع وزن التونة بعد التصفية.",
+   "ingredients": [
+    {
+     "food": "Tuna, canned in water",
+     "grams": 140,
+     "note_ar": "مصفاة"
+    },
+    {
+     "food": "Cucumber",
+     "grams": 150,
+     "note_ar": "مكعبات"
+    },
+    {
+     "food": "Tomato",
+     "grams": 150,
+     "note_ar": "مكعبات"
+    },
+    {
+     "food": "Boiled egg",
+     "grams": 100,
+     "note_ar": "بيضتين مقطعتين"
+    },
+    {
+     "food": "Olive oil",
+     "grams": 10,
+     "note_ar": ""
+    },
+    {
+     "food": "Parsley, raw",
+     "grams": 10,
+     "note_ar": "مفروم"
+    },
+    {
+     "seasoning_ar": "عصير ليمون وملح وفلفل أسود"
+    }
+   ],
+   "steps_ar": [
+    "قطّع الخيار والطماطم مكعبات في طبق كبير.",
+    "أضف التونة المصفاة والبيض المسلوق المقطع والبقدونس.",
+    "اخلط الزيت مع عصير الليمون والملح والفلفل، وصبّه فوق السلطة وقلّب برفق."
+   ]
+  },
+  {
+   "slug": "sayadeya-light",
+   "name_ar": "صيادية سمك خفيفة",
+   "name_en": "Light fish sayadeya",
+   "description_ar": "سمك بلطي مشوي مع رز بالبصل المحمر والكمون.",
+   "meal_types": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "serving_label_ar": "طبق متوسط",
+   "total_yield_g": 1350,
+   "prep_minutes": 15,
+   "cook_minutes": 40,
+   "tags": [
+    "high_protein",
+    "dairy_free"
+   ],
+   "serve_with_ar": "سلطة خضراء وطحينة",
+   "review_notes_ar": "نسخة مخففة (السمك مشوي مش مقلي). راجع كمية البصل المحمر والزيت.",
+   "ingredients": [
+    {
+     "food": "Fish (tilapia), grilled",
+     "grams": 500,
+     "note_ar": ""
+    },
+    {
+     "food": "White rice, cooked",
+     "grams": 600,
+     "note_ar": ""
+    },
+    {
+     "food": "Onion, raw",
+     "grams": 200,
+     "note_ar": "شرائح"
+    },
+    {
+     "food": "Vegetable oil",
+     "grams": 30,
+     "note_ar": ""
+    },
+    {
+     "food": "Garlic, raw",
+     "grams": 15,
+     "note_ar": "مهروس"
+    },
+    {
+     "seasoning_ar": "ملح وكمون وعصير ليمون"
+    }
+   ],
+   "steps_ar": [
+    "تبّل السمك بالملح والكمون والثوم وعصير الليمون واتركه 15 دقيقة، ثم اشويه في الفرن أو الجريل لحد ما يستوي.",
+    "حمّر البصل في الزيت على نار هادية 20 دقيقة مع التقليب لحد ما يبقى بني غامق.",
+    "اخلط الرز المسلوق مع نصف البصل المحمر وملعقة صغيرة كمون وسخّنه دقيقتين.",
+    "قدّم السمك فوق الرز وزيّن بباقي البصل."
+   ]
+  },
+  {
+   "slug": "oats-banana-honey",
+   "name_ar": "شوفان بالموز والعسل",
+   "name_en": "Oats with banana and honey",
+   "description_ar": "فطار سريع وشبعان: شوفان بالحليب والموز والعسل واللوز.",
+   "meal_types": [
+    "breakfast"
+   ],
+   "servings": 1,
+   "serving_label_ar": "طبق واحد",
+   "total_yield_g": 360,
+   "prep_minutes": 3,
+   "cook_minutes": 5,
+   "tags": [
+    "vegetarian"
+   ],
+   "serve_with_ar": "",
+   "review_notes_ar": "كل مكوناته موجودة في foods، فهي أول وصفة نقدر نحسب سعراتها فورًا.",
+   "ingredients": [
+    {
+     "food": "Oats, rolled (dry)",
+     "grams": 50,
+     "note_ar": ""
+    },
+    {
+     "food": "Milk, whole",
+     "grams": 200,
+     "note_ar": ""
+    },
+    {
+     "food": "Banana",
+     "grams": 100,
+     "note_ar": "شرائح"
+    },
+    {
+     "food": "Honey",
+     "grams": 10,
+     "note_ar": ""
+    },
+    {
+     "food": "Almonds",
+     "grams": 10,
+     "note_ar": "مفرومة"
+    }
+   ],
+   "steps_ar": [
+    "سخّن الحليب في حلة صغيرة، وأضف الشوفان وقلّب على نار هادية 4 إلى 5 دقائق لحد ما يتكاثف.",
+    "اسكبه في طبق وزيّن بالموز والعسل واللوز المفروم."
+   ]
+  }
+ ]
+}
