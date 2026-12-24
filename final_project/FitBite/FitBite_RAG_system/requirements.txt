@@ -1,8 +1,0 @@
-chromadb
-sentence-transformers
-sqlalchemy
-psycopg2-binary
-python-dotenv
-groq
-rank_bm25
-numpy
